@@ -1,5 +1,6 @@
 import { Client } from "@notionhq/client";
 import { NotionToMarkdown } from "notion-to-md";
+import { getCloudflareContext } from "@opennextjs/cloudflare";
 
 export interface ArticleSummary {
   id: string;
@@ -44,11 +45,26 @@ interface NotionPage {
   properties?: NotionPageProperties;
 }
 
-function getNotionClients() {
-  const apiKey = process.env.NOTION_API_KEY;
-  const databaseId = process.env.NOTION_DATABASE_ID;
+async function getNotionClients() {
+  let apiKey = process.env.NOTION_API_KEY;
+  let databaseId = process.env.NOTION_DATABASE_ID;
 
   if (!apiKey || !databaseId) {
+    try {
+      const { env } = await getCloudflareContext({ async: true });
+      const cfEnv = env as Record<string, string | undefined>;
+      apiKey = apiKey || cfEnv.NOTION_API_KEY;
+      databaseId = databaseId || cfEnv.NOTION_DATABASE_ID;
+    } catch {
+      // Not running inside Cloudflare context (e.g., next build).
+    }
+  }
+
+  if (!apiKey || !databaseId) {
+    console.warn("[notion] Missing Notion configuration", {
+      hasKey: Boolean(apiKey),
+      hasDbId: Boolean(databaseId),
+    });
     return null;
   }
 
@@ -146,7 +162,7 @@ async function resolveDataSourceId(notion: Client, databaseId: string): Promise<
 }
 
 export async function getPublishedPosts(): Promise<ArticleSummary[]> {
-  const clients = getNotionClients();
+  const clients = await getNotionClients();
   if (!clients) {
     return [];
   }
@@ -172,7 +188,7 @@ export async function getPublishedPosts(): Promise<ArticleSummary[]> {
 }
 
 export async function getPostBySlug(slug: string): Promise<ArticleDetail | null> {
-  const clients = getNotionClients();
+  const clients = await getNotionClients();
   if (!clients) {
     return null;
   }

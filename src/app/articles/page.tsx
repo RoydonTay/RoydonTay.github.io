@@ -6,6 +6,7 @@ import ArticlesListClient from "../../components/ArticlesListClient.jsx";
 import { getPublishedPosts } from "../../lib/notion";
 
 export const dynamic = "force-dynamic";
+export const fetchCache = "force-no-store";
 
 export const metadata: Metadata = {
   title: "Articles",

@@ -8,6 +8,7 @@ import Footer from "../../../components/Footer.jsx";
 import { formatArticleDate, getPostBySlug } from "../../../lib/notion";
 
 export const dynamic = "force-dynamic";
+export const fetchCache = "force-no-store";
 
 export async function generateMetadata({
   params,
