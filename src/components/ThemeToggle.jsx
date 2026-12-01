@@ -1,39 +1,36 @@
+"use client";
+
 import { useEffect, useState } from "react";
 
-const getInitialTheme = () => {
-  if (typeof window === "undefined") {
-    return "light";
-  }
-
-  const savedTheme = window.localStorage.getItem("theme");
-
-  if (savedTheme === "light" || savedTheme === "dark") {
-    return savedTheme;
-  }
-
-  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
-};
-
 export default function ThemeToggle() {
-  const [theme, setTheme] = useState(getInitialTheme);
+  const [theme, setTheme] = useState("light");
   const isDark = theme === "dark";
 
   useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-    window.localStorage.setItem("theme", theme);
-  }, [theme]);
+    const initial = document.documentElement.dataset.theme;
+    if (initial === "dark" || initial === "light") {
+      setTheme(initial);
+    }
+  }, []);
+
+  const toggleTheme = () => {
+    const next = isDark ? "light" : "dark";
+    setTheme(next);
+    document.documentElement.dataset.theme = next;
+    try {
+      window.localStorage.setItem("theme", next);
+    } catch {}
+  };
 
   return (
     <button
-      className="theme-toggle"
+      className="pill theme-toggle"
       type="button"
       aria-label={`Switch to ${isDark ? "light" : "dark"} theme`}
       aria-pressed={isDark}
-      onClick={() => setTheme(isDark ? "light" : "dark")}
+      onClick={toggleTheme}
     >
-      <span aria-hidden="true" className="theme-toggle__track">
-        <span className="theme-toggle__thumb" />
-      </span>
+      {isDark ? "light" : "dark"}
     </button>
   );
 }

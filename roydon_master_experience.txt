@@ -1,0 +1,507 @@
+﻿================================================================================
+MASTER EXPERIENCE REFERENCE: ROYDON TAY KAIYING
+Source of truth for all tailored resume generation
+================================================================================
+
+
+--------------------------------------------------------------------------------
+SECTION 0: RULES FOR THE RESUME GENERATOR (READ FIRST)
+--------------------------------------------------------------------------------
+
+
+1. This document is the ONLY source of facts about the candidate. If a fact is
+   not written here, it does not exist for the purposes of the resume. Do not
+   add any employer, title, date, technology, metric, dataset, model name, team
+   size, user count, or outcome that is not in this document.
+
+
+2. Never write a number (percentage, count, scale, latency, accuracy) unless it
+   appears in this document. The only metrics on file are the 0.91 R-squared in
+   the Liquid Volume Estimation project and the backtest final-equity figures
+   in the NUS FinTech Society entry (Section 6). Where no number exists,
+   describe the architecture, tools, scope, and responsibilities instead.
+
+
+3. Do not strengthen the ownership verb. Use the verb ceiling listed for each
+   item. Do not convert "experimented with" into "deployed", "accepted" into
+   "published" or "presented", or "developed" into "led".
+
+
+4. When the job description asks for something not covered here, omit it. Do
+   not stretch an adjacent skill to cover it. Instead, list it in a short gaps
+   note to the user after delivering the resume.
+
+
+5. Rewording for a job description is allowed: choose which facts to emphasize,
+   reorder them, and mirror terminology that is truthfully equivalent (see
+   Section 8). Adding facts is not allowed.
+
+
+6. The "Elaboration" notes explain what each item means in plain terms so the
+   generator can write fluent bullets. They add context about the technique,
+   not new claims about what the candidate did.
+
+
+7. No em dashes. Use hyphens for ranges and separators.
+
+
+--------------------------------------------------------------------------------
+SECTION 1: CANDIDATE PROFILE
+--------------------------------------------------------------------------------
+
+
+Name:      Roydon Tay Kaiying
+Location:  Singapore
+Email:     roydontay21@gmail.com
+Mobile:    +65 81137678
+LinkedIn:  linkedin.com/in/roydon-tay
+GitHub:    github.com/RoydonTay
+
+
+Specialization guidance:
+  Internship evidence is concentrated in LLM and agentic systems, retrieval,
+  and applied deep learning. Computer vision evidence is one project (Liquid
+  Volume Estimation). For a computer-vision-focused job description, lead with
+  that project and the OpenCV skill, and do not describe the candidate as a
+  computer vision specialist beyond that evidence.
+
+
+--------------------------------------------------------------------------------
+SECTION 2: EDUCATION
+--------------------------------------------------------------------------------
+
+
+National University of Singapore (NUS)
+  Degree:     Bachelor of Science
+  Major:      Data Science and Analytics
+  Minor:      Computer Science
+  Dates:      Aug 2023 - Present
+  GPA:        4.58 / 5.00
+  Relevant coursework: Machine Learning, Natural Language Processing, Big Data
+  Systems for Data Science, Mathematical Statistics, Data Structures and
+  Algorithms, Database Management
+
+
+--------------------------------------------------------------------------------
+SECTION 3: SKILLS
+--------------------------------------------------------------------------------
+
+
+Programming and Data
+  Python, Java, R, SQL, Pandas, Spark
+
+
+Machine Learning and Deep Learning
+  PyTorch, Scikit-learn, OpenCV
+
+
+Dev Tools and Platforms
+  Git, GitHub, FastAPI, Docker, Cloud services (Azure, AWS)
+
+
+Techniques evidenced in experience and projects (usable in Skills or bullets
+only where the supporting role or project is also included):
+  - Retrieval-Augmented Generation (RAG), agentic chatbots (Synapxe)
+  - Self-evolving meta-agent framework, ablation studies, benchmarking on
+    public datasets (DSO)
+  - Neural network architectures from research papers, A/B testing, live
+    traffic data analysis, RQ-VAE (Residual Quantized VAE) (Shopee)
+  - LLM evaluation pipelines, trace observability, prompt and context
+    engineering (Synapxe)
+  - Text vector similarity retrieval, reranker models, LLM-powered data
+    validation (PSA BDP)
+  - Supervised fine-tuning (SFT), GRPO reinforcement learning, LoRA on
+    open-source LLMs (MediLite)
+  - Object detection, image segmentation, deep learning vision models
+    (Liquid Volume Estimation)
+  - Agentic RAG, agentic automation tools, data quality management,
+    automation pipelines for link and content-change monitoring (schemes.sg)
+  - Automated data pipelines for Reddit text, FinBERT sentiment
+    classification, CNN-GRU time-series forecasting with exogenous sentiment
+    features, backtesting, quantitative feature engineering (NUS FinTech
+    Society)
+
+
+--------------------------------------------------------------------------------
+SECTION 4: WORK EXPERIENCE (REVERSE CHRONOLOGICAL)
+--------------------------------------------------------------------------------
+
+
+=== 4.1 DSO ================================================================
+
+
+Title:  AI Researcher Intern
+Dates:  May 2026 - Aug 2026
+
+
+Facts:
+  - Designed a novel self-evolving meta-agent framework, boosting benchmark
+    performance, with research submitted to and accepted by NeurIPS Meta-Agents workshop (non-archival, peer-reviewed).
+  - Engineered experiment code and executed rigorous ablation studies to
+    quantify the impact of agentic framework components, benchmarking
+    performance across public datasets.
+
+
+Elaboration:
+  - A self-evolving meta-agent framework is an agent system that improves its
+    own behavior or structure over iterations.
+  - Ablation studies remove or vary one component at a time to measure how much
+    each contributes to overall performance.
+
+
+Verb ceiling:
+  - Framework: "Designed"
+  - Experiment code: "Engineered"
+  - Ablations: "Executed" / "Ran"
+  - Paper: "submitted to and accepted by the NeurIPS Meta-Agents workshop
+    (non-archival, peer-reviewed)". Never "published" or "presented", and do
+    not describe it as a main-conference paper.
+
+
+Allowed bullet themes:
+  1. Designing the self-evolving meta-agent framework and its benchmark gains
+  2. Building experiment code and running ablation studies on agentic
+     framework components
+  3. Benchmarking across public datasets
+  4. Research submitted to and accepted by a NeurIPS workshop
+
+
+=== 4.2 Shopee =============================================================
+
+
+Title:  Algorithm Engineer Intern
+Dates:  Jan 2026 - May 2026
+
+
+Facts:
+  - Iterated upon cutting-edge neural network model architectures from papers
+    for Shopee's chatbot intent recommendation, and deployed models that
+    delivered measurable gains in online A/B tests.
+  - Experimented with RQ-VAE models for generation of discrete semantic IDs
+    from dense embeddings, to better integrate diverse data streams into
+    production models.
+  - Performed data analysis on live traffic data to identify and resolve
+    issues with online models.
+
+
+Elaboration:
+  - Chatbot intent recommendation: recommending likely user intents within
+    Shopee's chatbot.
+  - RQ-VAE (Residual Quantized VAE) compresses dense embedding vectors into
+    sequences of discrete codes, referred to here as semantic IDs.
+  - An online A/B test compares a new model against the existing one on live
+    traffic.
+
+
+Verb ceiling:
+  - Architecture work: "Iterated upon" / "Implemented" / "Tuned"
+  - Deployment: "Deployed models" (the resume's wording). Do not claim
+    ownership of serving infrastructure.
+  - RQ-VAE: "Experimented with" only. Do not say deployed or shipped.
+  - Traffic analysis: "Performed data analysis" / "Identified and resolved
+    issues"
+  - No A/B test numbers exist, so write "measurable gains" without
+    percentages.
+
+
+Allowed bullet themes:
+  1. Iterating on paper-derived neural architectures for chatbot intent
+     recommendation, deployed with measurable gains in online A/B tests
+  2. RQ-VAE experimentation for discrete semantic IDs from dense embeddings
+  3. Live traffic data analysis to find and resolve online model issues
+
+
+=== 4.3 Synapxe ============================================================
+
+
+Title:  AI Engineer Intern
+Dates:  Dec 2024 - Jul 2025
+
+
+Facts:
+  - Developed the HealthHub AI chatbot to streamline health-related inquiries,
+    using a RAG architecture to provide accurate, multi-lingual assistance to
+    a diverse user base.
+  - Spearheaded the design and deployment of an agentic chatbot capable of
+    vaccination eligibility checking and appointment booking, showcased at
+    AI Accelerate 2025 Conference.
+  - Integrated automated evaluation pipelines and trace observability into LLM
+    workflows to accelerate iterative prompt and context engineering.
+
+
+Elaboration:
+  - RAG (Retrieval-Augmented Generation) retrieves relevant documents and
+    supplies them to an LLM so answers are grounded in source content.
+  - An agentic chatbot uses an LLM that can take actions or call tools, here
+    to check vaccination eligibility and book appointments.
+  - Trace observability records the steps of an LLM workflow so behavior can
+    be inspected and debugged.
+
+
+Verb ceiling:
+  - HealthHub chatbot: "Developed"
+  - Agentic chatbot: "Spearheaded the design and deployment" (the resume's
+    wording)
+  - Evaluation pipelines and observability: "Integrated"
+  - No usage or accuracy numbers exist, so do not state any.
+
+
+Allowed bullet themes:
+  1. HealthHub AI chatbot using RAG with multi-lingual support
+  2. Agentic chatbot for vaccination eligibility checking and appointment
+     booking, showcased at AI Accelerate 2025 Conference
+  3. Evaluation pipelines and trace observability for faster prompt and
+     context engineering iteration
+
+
+=== 4.4 PSA BDP ============================================================
+
+
+Title:  Data Science Intern
+Dates:  May 2024 - Aug 2024
+
+
+Facts:
+  - Developed a text vector similarity retrieval and reranker-based search
+    tool for Harmonized Tariff System (HTS) classification.
+  - Identified major roadblocks affecting classification accuracy, and
+    designed an LLM-powered data validation flow to improve input data
+    consistency and prediction result recall.
+
+
+Elaboration:
+  - HTS classification assigns goods to Harmonized Tariff System codes.
+  - Retrieval finds candidate codes by embedding similarity, and a reranker
+    reorders the candidates for relevance.
+
+
+Verb ceiling:
+  - Search tool: "Developed"
+  - Roadblock analysis: "Identified"
+  - Validation flow: "Designed"
+  - No recall or accuracy numbers exist, so do not state any.
+
+
+Allowed bullet themes:
+  1. Text vector similarity retrieval and reranker search tool for HTS
+     classification
+  2. Diagnosing roadblocks affecting classification accuracy
+  3. LLM-powered data validation flow improving input consistency and recall
+
+
+--------------------------------------------------------------------------------
+SECTION 5: PROJECTS
+--------------------------------------------------------------------------------
+
+
+=== 5.1 MediLite: Layperson Friendly Medical Knowledge Chatbot =============
+
+
+Facts:
+  - Utilized supervised fine-tuning and GRPO reinforcement learning on
+    open-source LLMs with LoRA to train an LLM to generate accurate and
+    layperson friendly responses.
+
+
+Elaboration:
+  - LoRA is a parameter-efficient fine-tuning method.
+  - GRPO is a reinforcement learning method for optimizing LLM outputs
+    against a reward.
+
+
+Verb ceiling: "Utilized" / "Trained" / "Fine-tuned"
+
+
+=== 5.2 Computer Vision for Liquid Volume Estimation =======================
+
+
+Facts:
+  - Designed an end-to-end liquid volume prediction pipeline integrating
+    object detection, image segmentation and deep learning vision models,
+    achieving up to 0.91 R-squared in evaluations.
+
+
+Elaboration:
+  - R-squared measures how much of the variance in the target the model
+    explains. Always write "up to 0.91 R-squared", not a flat "0.91".
+
+
+Verb ceiling: "Designed"
+
+
+--------------------------------------------------------------------------------
+SECTION 6: LEADERSHIP AND ACTIVITIES
+--------------------------------------------------------------------------------
+
+
+NUS Statistics and Data Science Society, Workshops Executive
+  - Conducted workshops for fellow students discussing data science concepts
+    and skills, such as SQL, Machine Learning workflows and exploratory data
+    analysis methods.
+  Verb ceiling: "Conducted"
+
+
+schemes.sg (Better.sg), Volunteer Developer
+  Context: schemes.sg is a webapp that uses Agentic RAG to find relevant
+  schemes for those in need based on search queries.
+
+  Facts:
+  - Contributing to schemes.sg, a webapp that uses Agentic RAG to match people
+    in need with relevant schemes based on their search queries.
+  - Developing agentic automation tools to streamline scheme database
+    management and improve the accuracy and efficiency of data maintenance.
+  - Working on data quality management for the scheme database.
+  - Developing automation pipelines to discover moved links and check for
+    content updates on existing scheme pages.
+
+  Elaboration:
+  - Agentic RAG is RAG where an LLM agent decides how to retrieve, such as
+    choosing tools or running further retrieval steps, rather than doing a
+    single fixed lookup.
+  - Moved-link discovery and content-update checks keep the scheme database
+    current when source pages change location or wording.
+
+  Verb ceiling:
+  - Webapp as a whole: "Contributing to" (volunteer on a team project; do not
+    claim sole authorship or leadership of the product)
+  - Agentic automation tools: "Developing"
+  - Data quality management: "Working on"
+  - Link-discovery and content-update pipelines: "Developing"
+  - User behaviour analysis workflows: "Designing"
+  - No user counts, scheme counts, or impact numbers exist, so do not state any.
+  - Use present tense (ongoing work). No dates are on file; omit dates.
+
+  Allowed bullet themes:
+  1. Agentic RAG webapp that finds relevant schemes from search queries
+  2. Data quality management for the scheme database
+  3. Automation pipelines to discover moved links and check existing pages for
+     content updates
+  4. Agentic automation tools for scheme database management
+  5. Automated user behaviour analysis workflows for product insights
+
+
+NUS FinTech Society, Machine Learning Engineer
+  Context: Quantitative cryptocurrency analytics project investigating the
+  predictive relationship between market sentiment and digital asset price
+  movements.
+
+  Facts:
+  - Focused on quantitative cryptocurrency analytics, investigating the
+    predictive relationship between market sentiment and digital asset price
+    movements.
+  - Worked on time-series forecasting for Bitcoin (BTC) and Ethereum (ETH)
+    using a CNN-GRU forecasting model.
+  - Engineered an automated data pipeline to extract unstructured discussions
+    from crypto-focused Reddit communities (r/CryptoCurrency, r/Bitcoin,
+    r/ethereum), to capture retail sentiment dynamics that traditional market
+    data often overlooks.
+  - Processed the text data using FinBERT, a pretrained transformer-based
+    sentiment classifier, to derive granular, time-aligned polarity scores.
+  - Integrated the sentiment metrics as exogenous features alongside
+    historical OHLCV data in multivariate time-series models, which improved
+    forecasting performance.
+  - Evaluated sentiment aggregation metrics adopted from a research paper
+    (labelled B-B1 and B-B2) against a price-only baseline. In a backtest
+    with a starting capital of $10,000, final equity was $10,622.86 for B-B1
+    and $10,455.51 for B-B2, versus $10,104.19 for the price-only model. A
+    further variant, B-A4, reached $10,419.19.
+  - Gained hands-on experience in quantitative feature engineering, NLP in
+    financial contexts, and handling the high volatility and non-stationary
+    dynamics of cryptocurrency markets.
+
+  Elaboration:
+  - OHLCV is open, high, low, close and volume price data.
+  - Exogenous features are external input variables (here, sentiment scores)
+    supplied to a forecasting model in addition to the series being predicted.
+  - Polarity scores measure how positive or negative a piece of text is.
+  - Non-stationary means the statistical properties of the series, such as
+    mean and variance, change over time.
+  - FinBERT is a BERT-based language model pretrained for financial text
+    sentiment.
+  - CNN-GRU combines convolutional layers (local pattern extraction) with a
+    gated recurrent unit (sequence modelling).
+  - Sentiment aggregation metrics combine many individual post-level scores
+    into one value per time step. B-B1 and B-B2 come from a research paper.
+  - A backtest simulates trading on historical data using model signals. Final
+    equity is the account value at the end of the simulation.
+  - Derived arithmetic (not separate claims): on $10,000 starting capital,
+    B-B1 is +6.23 percent, B-B2 +4.56 percent, B-A4 +4.19 percent, and
+    price-only +1.04 percent over the backtest period. Prefer stating final
+    equity as reported, or these derived returns, and always say "in a
+    backtest".
+
+  Verb ceiling:
+  - Data pipeline: "Engineered"
+  - Sentiment scoring: "Processed" / "Derived"
+  - Model inputs: "Integrated"
+  - CNN-GRU forecasting model: "Worked on" / "Focused on". Do not say
+    "Designed" or "Built", as authorship of the architecture is not on file.
+  - Aggregation comparison: "Evaluated" / "Compared"
+  - Results: always "in a backtest". Do not call them live trading results,
+    profit, returns achieved, or alpha. Do not claim outperformance of the
+    market or buy-and-hold, as no such comparison is on file. Do not state the
+    backtest period length or which asset (BTC or ETH) the figures refer to,
+    as neither is on file.
+  - "Improved forecasting performance" is on file as a qualitative statement.
+    No error metrics (RMSE, MAE, accuracy) exist, so do not state any.
+  - Do not claim the models were deployed.
+  - Aggregation metrics: "adopted from a research paper". Do not claim the
+    candidate invented them.
+  - Past tense. No dates are on file; omit dates.
+
+  Allowed bullet themes:
+  1. Quantitative analysis of the relationship between market sentiment and
+     BTC and ETH price movements
+  2. Automated pipeline extracting unstructured Reddit crypto discussions
+  3. FinBERT sentiment classification into time-aligned polarity scores
+  4. Sentiment scores integrated as exogenous features with OHLCV data in a
+     CNN-GRU multivariate forecasting model, improving forecasting
+     performance
+  5. Comparing sentiment aggregation metrics from a research paper against a
+     price-only baseline, with the best variant (B-B1) reaching $10,622.86
+     final equity versus $10,104.19 in a backtest from $10,000
+  6. Feature engineering, financial NLP, and handling volatile, non-stationary
+     crypto data
+
+
+--------------------------------------------------------------------------------
+SECTION 7: RECOGNITION
+--------------------------------------------------------------------------------
+
+
+  - DSO research accepted by the NeurIPS Meta-Agents workshop (non-archival,
+    peer-reviewed).
+  - Agentic chatbot showcased at AI Accelerate 2025 Conference (Synapxe).
+
+
+--------------------------------------------------------------------------------
+SECTION 8: PHRASING GUIDE
+--------------------------------------------------------------------------------
+
+
+Ownership verbs, strongest to weakest (use no stronger than the item's ceiling):
+  Spearheaded : only where this document already uses it (Synapxe agentic
+                chatbot)
+  Designed / Built / Engineered : main author of the component
+  Developed / Implemented / Integrated : hands-on work
+  Iterated upon / Tuned : improved an existing approach
+  Experimented with : tried, not shipped
+
+
+Safe equivalent terms:
+  RAG = retrieval-augmented generation
+  agentic chatbot = LLM chatbot that can take actions or call tools
+  semantic IDs = discrete codes produced by RQ-VAE
+  reranker = second-stage ranking model
+  exogenous features = external input variables added to a forecasting model
+  OHLCV = open, high, low, close, volume price data
+  FinBERT = pretrained transformer-based financial sentiment classifier
+  CNN-GRU = hybrid convolutional and gated recurrent forecasting model
+  sentiment polarity score = numeric measure of how positive or negative text is
+
+
+Do not convert:
+  Experimented -> Deployed
+  Accepted -> Published / Presented / Main-conference paper
+  Developed -> Led
+  Used -> Expert in

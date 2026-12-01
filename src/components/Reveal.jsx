@@ -1,10 +1,12 @@
+"use client";
+
 import { useEffect, useRef, useState } from "react";
 
 export default function Reveal({
   as: Component = "div",
   children,
   className = "",
-  delay = 0,
+  delay = 100,
   replay = false,
   ...props
 }) {
@@ -23,27 +25,50 @@ export default function Reveal({
       return undefined;
     }
 
+    let rafId = null;
+    let rafId2 = null;
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
-          setIsVisible(true);
+          rafId = requestAnimationFrame(() => {
+            rafId2 = requestAnimationFrame(() => {
+              setIsVisible(true);
+            });
+          });
 
           if (!replay) {
             observer.unobserve(entry.target);
           }
         } else if (replay) {
+          if (rafId !== null) {
+            cancelAnimationFrame(rafId);
+            rafId = null;
+          }
+          if (rafId2 !== null) {
+            cancelAnimationFrame(rafId2);
+            rafId2 = null;
+          }
           setIsVisible(false);
         }
       },
       {
-        rootMargin: "0px 0px -12% 0px",
-        threshold: 0.16,
+        rootMargin: "0px 0px -8% 0px",
+        threshold: 0.08,
       },
     );
 
     observer.observe(node);
 
-    return () => observer.disconnect();
+    return () => {
+      if (rafId !== null) {
+        cancelAnimationFrame(rafId);
+      }
+      if (rafId2 !== null) {
+        cancelAnimationFrame(rafId2);
+      }
+      observer.disconnect();
+    };
   }, [replay]);
 
   return (

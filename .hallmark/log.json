@@ -1,0 +1,29 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Bento Grid",
+  "theme": "ultraviolet",
+  "axes": "light+dark/geometric-sans/cool",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "letter close",
+  "imagery": "user portrait in hero slot",
+  "photos": [],
+  "entry": "src/App.jsx",
+  "fingerprint": "Left-margin|Asymmetric spans|Hairline|Solid|Tightly cropped|None",
+  "sections": [
+   "Hero (Stage)",
+   "About (Paper-2 Split Band)",
+   "Experience (Hairline Rows)",
+   "Projects (Bento Grid)",
+   "Skills (Table)",
+   "Footer (Record Band)"
+  ],
+  "signature": "light-outfit verified figures and ultraviolet portrait slot",
+  "waived": [],
+  "prompt": "Personal AI/ML engineering and applied research portfolio for Roydon Tay Kaiying",
+  "date": "2026-11-28"
+ }
+]

@@ -1,6 +1,15 @@
 node_modules/
 dist/
+.next/
+.open-next/
+.wrangler/
+next-env.d.ts
 .pnpm-store/
 .vite-dev*.log
 *.local
 reference/
+.agent/
+.impeccable/
+.hallmark/
+.env
+.env.example

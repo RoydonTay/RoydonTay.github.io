@@ -1,14 +1,17 @@
 export const skillGroups = [
   {
-    title: "Programming / Data",
-    skills: ["Python", "SQL", "R", "Java", "Pandas", "Scikit-learn", "Spark"],
+    title: "programming & data",
+    skills: ["python", "java", "r", "sql", "pandas", "spark"],
+    context: "Data pipelines, backtesting, and analytics across NUS coursework and internships.",
   },
   {
-    title: "Machine Learning / AI",
-    skills: ["PyTorch", "NLP", "Recommender Systems", "RAG", "LLM Agents", "Computer Vision"],
+    title: "machine learning & deep learning",
+    skills: ["pytorch", "scikit-learn", "opencv", "rag", "llm agents", "rq-vae"],
+    context: "Recommender architectures, SFT/GRPO fine-tuning, vision segmentation, and agentic workflows.",
   },
   {
-    title: "Tools",
-    skills: ["Git", "GitHub", "FastAPI", "Docker", "Azure", "AWS"],
+    title: "dev tools & platforms",
+    skills: ["git", "github", "fastapi", "docker", "azure", "aws"],
+    context: "Evaluation pipelines, trace observability, API services, and cloud deployment.",
   },
 ];
