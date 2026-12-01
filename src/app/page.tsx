@@ -9,7 +9,6 @@ import Footer from "../components/Footer.jsx";
 import { getPublishedPosts } from "../lib/notion";
 
 export const dynamic = "force-dynamic";
-export const fetchCache = "force-no-store";
 
 export default async function HomePage() {
   const posts = await getPublishedPosts();
