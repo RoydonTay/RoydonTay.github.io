@@ -70,6 +70,25 @@ async function getNotionClients() {
 
   const notion = new Client({ auth: apiKey });
   const n2m = new NotionToMarkdown({ notionClient: notion });
+
+  n2m.setCustomTransformer("embed", async (block) => {
+    const embedBlock = block as {
+      embed?: { url?: string; caption?: NotionRichTextItem[] };
+    };
+    const url = embedBlock.embed?.url?.trim();
+    if (!url) return "";
+
+    const caption = joinPlainText(embedBlock.embed?.caption);
+    const isImageUrl =
+      /\.(png|jpe?g|webp|gif|svg|avif)(\?.*)?$/i.test(url) ||
+      /^https?:\/\/(images\.unsplash\.com|i\.imgur\.com|res\.cloudinary\.com)\//i.test(url);
+
+    if (isImageUrl) {
+      return `![${caption}](${url})`;
+    }
+    return `[${caption || url}](${url})`;
+  });
+
   return { notion, n2m, databaseId };
 }
 
