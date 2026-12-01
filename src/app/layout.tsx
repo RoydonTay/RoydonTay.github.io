@@ -1,21 +1,6 @@
 import type { Metadata } from "next";
-import { Outfit, Onest } from "next/font/google";
 import Script from "next/script";
 import "../styles/globals.css";
-
-const outfit = Outfit({
-  subsets: ["latin"],
-  weight: ["300", "500"],
-  variable: "--font-outfit",
-  display: "swap",
-});
-
-const onest = Onest({
-  subsets: ["latin"],
-  weight: ["400"],
-  variable: "--font-onest",
-  display: "swap",
-});
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://roydontay.com";
 
@@ -61,12 +46,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${outfit.variable} ${onest.variable}`}
-      suppressHydrationWarning
-    >
+    <html lang="en" suppressHydrationWarning>
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500&family=Onest:wght@400&display=swap"
+          rel="stylesheet"
+        />
         <Script id="theme-init" strategy="beforeInteractive">
           {themeInitScript}
         </Script>
