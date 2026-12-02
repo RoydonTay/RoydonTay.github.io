@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import ThemeToggle from "./ThemeToggle.jsx";
@@ -26,7 +25,6 @@ const handleAnchorClick = (event, href) => {
 };
 
 export default function Navbar() {
-  const [menuOpen, setMenuOpen] = useState(false);
   const pathname = usePathname();
   const isHome = pathname === "/";
 
@@ -50,11 +48,7 @@ export default function Navbar() {
           <span className="brand-name">roydon tay</span>
         </Link>
         <div className="nav-actions">
-          <ul
-            id="primary-nav-links"
-            className={`nav-links ${menuOpen ? "is-open" : ""}`.trim()}
-            onClick={() => setMenuOpen(false)}
-          >
+          <ul id="primary-nav-links" className="nav-links">
             {navItems.map((item) => {
               const resolvedHref = isHome ? item.href : `/${item.href}`;
               return (
@@ -72,16 +66,6 @@ export default function Navbar() {
             })}
           </ul>
           <ThemeToggle />
-          <button
-            type="button"
-            className="pill nav-menu-toggle"
-            aria-expanded={menuOpen}
-            aria-controls="primary-nav-links"
-            aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
-            onClick={() => setMenuOpen((open) => !open)}
-          >
-            {menuOpen ? "close" : "menu"}
-          </button>
         </div>
       </nav>
     </header>
